@@ -471,16 +471,13 @@ body textarea {
 .expedition-grid {
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-auto-rows: 1fr;
     gap: 12px;
 }
 
 .expedition-card {
     border: 1px solid rgba(255, 255, 255, .17);
     background: rgba(255, 255, 255, .035);
-}
-
-.expedition-card:last-child {
-    grid-column: span 2;
 }
 
 .expedition-card summary {
@@ -1321,6 +1318,10 @@ body textarea {
         grid-template-columns: 1fr;
     }
 
+    .expedition-grid {
+        grid-auto-rows: auto;
+    }
+
     .about-lead {
         grid-row: auto;
     }
@@ -1337,6 +1338,10 @@ body textarea {
 
     .expedition-card:last-child {
         grid-column: auto;
+    }
+
+    .expedition-card-empty {
+        display: none;
     }
 
     .expedition-photo {
