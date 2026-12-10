@@ -948,6 +948,7 @@ body textarea {
 
 .footer-brand .brand {
     display: flex;
+    flex-direction: column;
     align-items: flex-start;
     color: white;
     font-size: 11px;
