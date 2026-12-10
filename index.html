@@ -230,11 +230,57 @@
     </main>
 
     <footer class="site-footer">
-        <a class="footer-brand" href="#inicio">CHINA BUSINESS <span>&amp; PLEASURE TRIPS</span></a>
-        <p>Expediciones ejecutivas privadas · México y China</p>
-        <!-- <a href="mailto:ventas@chinabusinesssolutions.com">Contacto por correo ↗</a> -->
-        <small>© <span id="current-year"></span> China Business &amp; Pleasure Trips</small>
+        <div class="footer-brand">
+            <a class="brand" href="#inicio">CHINA BUSINESS<br><span>&amp; PLEASURE TRIPS</span></a>
+            <p>Expediciones ejecutivas privadas · México y China</p>
+        </div>
+
+        <div class="footer-links">
+            <div class="footer-socials" aria-label="Redes sociales oficiales">
+                <a href="URL_DE_TU_PAGINA_DE_EMPRESA_LINKEDIN" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn oficial">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                        <path d="M19 3A2 2 0 0 1 21 5V19A2 2 0 0 1 19 21H5A2 2 0 0 1 3 19V5A2 2 0 0 1 5 3H19M18.5 18.5V13.2A3.26 3.26 0 0 0 15.24 9.94C14.39 9.94 13.4 10.46 12.92 11.24V10.13H10.13V18.5H12.92V13.57C12.92 12.8 13.54 12.17 14.31 12.17A1.4 1.4 0 0 1 15.71 13.57V18.5H18.5M6.88 8.56A1.68 1.68 0 0 0 8.56 6.88C8.56 5.95 7.81 5.19 6.88 5.19A1.69 1.69 0 0 0 5.19 6.88C5.19 7.81 5.95 8.56 6.88 8.56M8.27 18.5V10.13H5.5V18.5H8.27Z"/>
+                    </svg>
+                    <span>LinkedIn</span>
+                </a>
+                <a href="URL_DE_TU_PAGINA_FACEBOOK" target="_blank" rel="noopener noreferrer" aria-label="Facebook oficial">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                        <path d="M12 2.04C6.5 2.04 2 6.53 2 12.06C2 17.06 5.66 21.21 10.44 21.96V14.96H7.9V12.06H10.44V9.85C10.44 7.34 11.93 5.96 14.22 5.96C15.31 5.96 16.45 6.15 16.45 6.15V8.62H15.19C13.95 8.62 13.56 9.39 13.56 10.18V12.06H16.34L15.89 14.96H13.56V21.96A10 10 0 0 0 22 12.06C22 6.53 17.5 2.04 12 2.04Z"/>
+                    </svg>
+                    <span>Facebook</span>
+                </a>
+            </div>
+
+            <div class="footer-legal">
+                <button type="button" class="privacy-trigger" onclick="document.getElementById('modal-privacidad').showModal()">
+                    Aviso de Privacidad
+                </button>
+                <span>·</span>
+                <span>© 2026 China, Business &amp; Pleasure Trips</span>
+            </div>
+        </div>
     </footer>
+
+    <dialog id="modal-privacidad" class="privacy-modal" aria-labelledby="privacy-title">
+        <div class="privacy-modal-content">
+            <div class="privacy-modal-header">
+                <h3 id="privacy-title">Aviso de Privacidad Integral</h3>
+                <button type="button" class="privacy-close" onclick="document.getElementById('modal-privacidad').close()" aria-label="Cerrar aviso de privacidad">✕</button>
+            </div>
+            <div class="privacy-modal-body">
+                <p><strong>China, Business &amp; Pleasure Trips</strong>, con domicilio operativo en el Estado de México, México, y correo de contacto <strong>ventas@chinabusinesssolutions.com</strong>, es responsable del tratamiento y protección de sus datos personales de conformidad con la Ley Federal de Protección de Datos Personales en Posesión de los Particulares (LFPDPPP).</p>
+
+                <h4>1. Datos personales que recabamos</h4>
+                <p>A través de nuestro formulario de postulación ejecutiva recabamos datos de identificación y contacto corporativo: nombre completo, puesto, empresa, teléfono/WhatsApp, correo electrónico, sector industrial y requerimientos generales de importación.</p>
+
+                <h4>2. Finalidades del tratamiento</h4>
+                <p>Sus datos serán utilizados exclusivamente para: (a) evaluar la viabilidad comercial de su empresa para nuestras expediciones B2B; (b) agendar entrevistas de orientación; (c) enviar dossiers ejecutivos e información sobre fechas de salida; y (d) dar seguimiento a cotizaciones de logística y control de calidad.</p>
+
+                <h4>3. Transferencia y derechos ARCO</h4>
+                <p>Sus datos no serán vendidos ni compartidos con terceros ajenos a la operación logística de su solicitud. Usted puede ejercer sus derechos de Acceso, Rectificación, Cancelación u Oposición (ARCO) enviando un correo electrónico a <strong>ventas@chinabusinesssolutions.com</strong>.</p>
+            </div>
+        </div>
+    </dialog>
 
     <script src="./assets/email-config.js"></script>
     <script>
@@ -395,7 +441,6 @@
             }
         });
 
-        document.querySelector("#current-year").textContent = new Date().getFullYear();
     </script>
 </body>
 
