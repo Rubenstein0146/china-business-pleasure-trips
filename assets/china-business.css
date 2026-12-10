@@ -402,7 +402,6 @@ body textarea {
 }
 
 .about-lead {
-    grid-row: span 2;
     background: #edeae1;
 }
 
